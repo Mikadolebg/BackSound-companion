@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">«الإعدادات، التحكم عن بعد»</string>
+    <string name="choose">اختر جهازًا</string>
+    <string name="searching">جارٍ البحث عن الأجهزة…</string>
+    <string name="none">لم يُعثر على أي جهاز</string>
+    <string name="none_how">على PS4، افتح BackSound ثم فعّل %s. يجب أن يكون جهاز الألعاب وهذا الجهاز على الشبكة نفسها.</string>
+    <string name="remote_off">%s: التحكم عن بعد متوقف</string>
+    <string name="remote_off_how">على جهاز الألعاب، افتح BackSound ثم فعّل %s.</string>
+    <string name="offline">لا توجد شبكة محلية</string>
+    <string name="offline_how">صِل هذا الجهاز بالشبكة نفسها التي يتصل بها جهاز الألعاب.</string>
+    <string name="search_again">البحث مجددًا</string>
+    <string name="back">العودة إلى الأجهزة</string>
+    <string name="gone">%s لا يستجيب</string>
+    <string name="gone_how">تأكد من أن جهاز الألعاب يعمل ومن أن %s مفعّل في BackSound.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="key_changed">%s: تغيّرت الصفحة الآمنة</string>
+    <string name="key_changed_how">لم يعد جهاز الألعاب يعرض المفتاح الذي يعرفه هذا التطبيق. هذا طبيعي إذا مُسحت بيانات BackSound على جهاز الألعاب. وإلا فقد يكون جهاز آخر يجيب بدلًا منه.</string>
+    <string name="key_accept">الوثوق به</string>
+    <string name="device_sound">صوت هذا الجهاز</string>
+    <string name="sending_microphone">يُرسَل الميكروفون إلى %s</string>
+    <string name="sending_device">يُرسَل صوت هذا الجهاز إلى %s</string>
+    <string name="stop">إيقاف</string>
+    <string name="sound_channel">الصوت المرسَل إلى جهاز الألعاب</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">‘Instellingen → Afstandsbediening’</string>
+    <string name="choose">Kies een console</string>
+    <string name="searching">Consoles zoeken…</string>
+    <string name="none">Geen console gevonden</string>
+    <string name="none_how">Open BackSound op de PS4 en zet %s aan. De console en dit apparaat moeten op hetzelfde netwerk zitten.</string>
+    <string name="remote_off">%s: de afstandsbediening staat uit</string>
+    <string name="remote_off_how">Open BackSound op de console en zet %s aan.</string>
+    <string name="offline">Geen lokaal netwerk</string>
+    <string name="offline_how">Verbind dit apparaat met hetzelfde netwerk als de console.</string>
+    <string name="search_again">Opnieuw zoeken</string>
+    <string name="back">Terug naar de consoles</string>
+    <string name="gone">%s antwoordt niet</string>
+    <string name="gone_how">Controleer of de console aan staat en of in BackSound %s aan staat.</string>
+    <string name="retry">Opnieuw</string>
+    <string name="key_changed">%s: de beveiligde pagina is veranderd</string>
+    <string name="key_changed_how">De console toont niet meer de sleutel die deze app kent. Dat is normaal als de gegevens van BackSound op de console zijn gewist. Zo niet, dan antwoordt er misschien een ander apparaat in haar plaats.</string>
+    <string name="key_accept">Vertrouwen</string>
+    <string name="device_sound">Geluid van dit apparaat</string>
+    <string name="sending_microphone">Microfoon wordt naar %s gestuurd</string>
+    <string name="sending_device">Geluid van dit apparaat wordt naar %s gestuurd</string>
+    <string name="stop">Stoppen</string>
+    <string name="sound_channel">Geluid naar de console</string>
+</resources>

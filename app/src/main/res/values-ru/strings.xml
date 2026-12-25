@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">«Настройки → Удалённое управление»</string>
+    <string name="choose">Выберите консоль</string>
+    <string name="searching">Поиск консолей…</string>
+    <string name="none">Консоли не найдены</string>
+    <string name="none_how">На PS4 откройте BackSound и включите %s. Консоль и это устройство должны быть в одной сети.</string>
+    <string name="remote_off">%s: удалённое управление выключено</string>
+    <string name="remote_off_how">На консоли откройте BackSound и включите %s.</string>
+    <string name="offline">Нет локальной сети</string>
+    <string name="offline_how">Подключите это устройство к той же сети, что и консоль.</string>
+    <string name="search_again">Искать снова</string>
+    <string name="back">Назад к консолям</string>
+    <string name="gone">%s не отвечает</string>
+    <string name="gone_how">Проверьте, что консоль включена, а в BackSound включено %s.</string>
+    <string name="retry">Повторить</string>
+    <string name="key_changed">%s: защищённая страница изменилась</string>
+    <string name="key_changed_how">Консоль больше не показывает ключ, известный этому приложению. Это нормально, если данные BackSound на консоли были удалены. Если нет, возможно, вместо неё отвечает другое устройство.</string>
+    <string name="key_accept">Доверять</string>
+    <string name="device_sound">Звук этого устройства</string>
+    <string name="sending_microphone">Микрофон передаётся на %s</string>
+    <string name="sending_device">Звук этого устройства передаётся на %s</string>
+    <string name="stop">Остановить</string>
+    <string name="sound_channel">Звук, передаваемый на консоль</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">“Configurações → Controle remoto”</string>
+    <string name="choose">Escolha um console</string>
+    <string name="searching">Procurando consoles…</string>
+    <string name="none">Nenhum console encontrado</string>
+    <string name="none_how">No PS4, abra o BackSound e ative %s. O console e este dispositivo devem estar na mesma rede.</string>
+    <string name="remote_off">%s: o controle remoto está desligado</string>
+    <string name="remote_off_how">No console, abra o BackSound e ative %s.</string>
+    <string name="offline">Sem rede local</string>
+    <string name="offline_how">Conecte este dispositivo à mesma rede do console.</string>
+    <string name="search_again">Procurar de novo</string>
+    <string name="back">Voltar aos consoles</string>
+    <string name="gone">%s não responde</string>
+    <string name="gone_how">Verifique se o console está ligado e se, no BackSound, %s está ativado.</string>
+    <string name="retry">Tentar de novo</string>
+    <string name="key_changed">%s: a página segura mudou</string>
+    <string name="key_changed_how">O console não mostra mais a chave que este app conhece. Isso é normal se os dados do BackSound foram apagados no console. Caso contrário, outro dispositivo pode estar respondendo no lugar dele.</string>
+    <string name="key_accept">Confiar</string>
+    <string name="device_sound">Som deste dispositivo</string>
+    <string name="sending_microphone">Microfone enviado para %s</string>
+    <string name="sending_device">Som deste dispositivo enviado para %s</string>
+    <string name="stop">Parar</string>
+    <string name="sound_channel">Som enviado ao console</string>
+</resources>

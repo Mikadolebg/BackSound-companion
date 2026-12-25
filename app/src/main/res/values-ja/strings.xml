@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">「設定 → リモートコントロール」</string>
+    <string name="choose">本体を選択</string>
+    <string name="searching">本体を探しています…</string>
+    <string name="none">本体が見つかりません</string>
+    <string name="none_how">PS4でBackSoundを開き、%sをオンにしてください。本体とこの端末は同じネットワークに接続されている必要があります。</string>
+    <string name="remote_off">%s：リモートコントロールがオフです</string>
+    <string name="remote_off_how">本体でBackSoundを開き、%sをオンにしてください。</string>
+    <string name="offline">ローカルネットワークがありません</string>
+    <string name="offline_how">この端末を本体と同じネットワークに接続してください。</string>
+    <string name="search_again">もう一度探す</string>
+    <string name="back">本体の一覧に戻る</string>
+    <string name="gone">%sが応答しません</string>
+    <string name="gone_how">本体の電源が入っていて、BackSoundで%sがオンになっていることを確認してください。</string>
+    <string name="retry">再試行</string>
+    <string name="key_changed">%s：安全なページが変わりました</string>
+    <string name="key_changed_how">本体が、このアプリの知っている鍵を示さなくなりました。本体のBackSoundのデータを消去した場合は正常です。そうでない場合は、別の機器が代わりに応答している可能性があります。</string>
+    <string name="key_accept">信頼する</string>
+    <string name="device_sound">この端末の音声</string>
+    <string name="sending_microphone">マイクを%sに送信中</string>
+    <string name="sending_device">この端末の音声を%sに送信中</string>
+    <string name="stop">停止</string>
+    <string name="sound_channel">本体に送信する音声</string>
+</resources>

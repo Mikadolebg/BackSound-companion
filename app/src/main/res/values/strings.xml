@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BackSound Companion</string>
+    <!-- Where BackSound turns its remote control on, in its own words. -->
+    <string name="remote_path">“Settings → Remote control”</string>
+    <string name="choose">Choose a console</string>
+    <string name="searching">Looking for consoles…</string>
+    <string name="none">No console found</string>
+    <string name="none_how">On the PS4, open BackSound, then turn on %s. The console and this device must be on the same network.</string>
+    <string name="remote_off">%s: the remote control is off</string>
+    <string name="remote_off_how">On the console, open BackSound, then turn on %s.</string>
+    <string name="offline">No local network</string>
+    <string name="offline_how">Connect this device to the same network as the console.</string>
+    <string name="search_again">Search again</string>
+    <string name="back">Back to the consoles</string>
+    <string name="gone">%s does not answer</string>
+    <string name="gone_how">Check that the console is on, and in BackSound that %s is on.</string>
+    <string name="retry">Retry</string>
+    <string name="key_changed">%s: the secure page has changed</string>
+    <string name="key_changed_how">The console no longer shows the key this app knows. That is normal if BackSound\'s data was erased on the console. If not, another device may be answering in its place.</string>
+    <string name="key_accept">Trust it</string>
+    <string name="device_sound">Sound of this device</string>
+    <string name="sending_microphone">Microphone sent to %s</string>
+    <string name="sending_device">Sound of this device sent to %s</string>
+    <string name="stop">Stop</string>
+    <string name="sound_channel">Sound sent to the console</string>
+</resources>

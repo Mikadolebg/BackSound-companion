@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">“Ayarlar → Uzaktan kumanda”</string>
+    <string name="choose">Bir konsol seçin</string>
+    <string name="searching">Konsollar aranıyor…</string>
+    <string name="none">Konsol bulunamadı</string>
+    <string name="none_how">PS4’te BackSound’u açın, ardından şunu etkinleştirin: %s. Konsol ve bu cihaz aynı ağda olmalıdır.</string>
+    <string name="remote_off">%s: uzaktan kumanda kapalı</string>
+    <string name="remote_off_how">Konsolda BackSound’u açın, ardından şunu etkinleştirin: %s.</string>
+    <string name="offline">Yerel ağ yok</string>
+    <string name="offline_how">Bu cihazı konsolla aynı ağa bağlayın.</string>
+    <string name="search_again">Yeniden ara</string>
+    <string name="back">Konsollara dön</string>
+    <string name="gone">%s yanıt vermiyor</string>
+    <string name="gone_how">Konsolun açık olduğunu ve BackSound’da şunun etkin olduğunu denetleyin: %s.</string>
+    <string name="retry">Yeniden dene</string>
+    <string name="key_changed">%s: güvenli sayfa değişti</string>
+    <string name="key_changed_how">Konsol artık bu uygulamanın bildiği anahtarı göstermiyor. Konsoldaki BackSound verileri silindiyse bu normaldir. Silinmediyse onun yerine başka bir cihaz yanıt veriyor olabilir.</string>
+    <string name="key_accept">Güven</string>
+    <string name="device_sound">Bu cihazın sesi</string>
+    <string name="sending_microphone">Mikrofon gönderiliyor: %s</string>
+    <string name="sending_device">Bu cihazın sesi gönderiliyor: %s</string>
+    <string name="stop">Durdur</string>
+    <string name="sound_channel">Konsola gönderilen ses</string>
+</resources>
